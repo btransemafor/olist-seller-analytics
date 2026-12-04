@@ -10,6 +10,8 @@ The objective is to understand how the seller base evolved over time, identify p
 
 The analysis was conducted using **SQL Server 2022, Python, Google Sheets, and Looker Studio**.
 
+🔗 **[Explore the Interactive Project Website](https://btransemafor.github.io/DA-Portfolia-Olist-Brazil/)**
+
 ### Research Question
 
 > How is the marketplace's seller base growing, and to what extent can sellers maintain their transaction activity over time?
